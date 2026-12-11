@@ -1,0 +1,21 @@
+[
+  {"name": "ask", "arguments": {"x": 1},
+   "canonical": "{\"args\":{\"x\":1},\"name\":\"ask\"}",
+   "key": "ffde14f0aa68668276ae9ec886262bf1bede5d37fdcd2c1588bfeb803c18885f"},
+  {"name": "ask", "arguments": {"x": 1.0},
+   "canonical": "{\"args\":{\"x\":1},\"name\":\"ask\"}",
+   "key": "ffde14f0aa68668276ae9ec886262bf1bede5d37fdcd2c1588bfeb803c18885f"},
+  {"name": "f", "arguments": {"d": {"k": "v"}, "c": [true, 0.5], "b": null, "a": "é"},
+   "canonical": "{\"args\":{\"a\":\"é\",\"b\":null,\"c\":[true,0.5],\"d\":{\"k\":\"v\"}},\"name\":\"f\"}",
+   "key": "54a88b11f1866953acf56353b79742b2c740fb3da14d9eaaa68cdaaf20485999"},
+  {"name": "n", "arguments": {"big": 1e21, "small": 1e-7, "tiny": 0.000001},
+   "canonical": "{\"args\":{\"big\":1e+21,\"small\":1e-7,\"tiny\":0.000001},\"name\":\"n\"}",
+   "key": "a5b1aa9a3227dfb3479a8c13860b582e9746b2288939fe4c5fe4da382ae41236"},
+  {"name": "ask",
+   "arguments": {"model": "jev-1.14.0", "question": {"type": "choice", "instructions": "Does it?", "criteria": {"yes": "It does", "no": null}}},
+   "canonical": "{\"args\":{\"model\":\"jev-1.14.0\",\"question\":{\"criteria\":{\"no\":null,\"yes\":\"It does\"},\"instructions\":\"Does it?\",\"type\":\"choice\"}},\"name\":\"ask\"}",
+   "key": "582276e15038f1c66efec330a607df591a67aaa88fcf70f1ce488d7e4a5077a8"},
+  {"name": "ask", "arguments": {"m": {"id": "r"}},
+   "canonical": "{\"args\":{\"m\":{\"id\":\"r\"}},\"name\":\"ask\"}",
+   "key": "d243df605750f2db33c30749e60faa6f85e2e726dedb842afbf3c4d7345e79f0"}
+]

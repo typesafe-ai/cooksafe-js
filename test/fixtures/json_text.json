@@ -1,0 +1,107 @@
+[
+  {
+    "value": {
+      "a": [
+        1,
+        2,
+        {
+          "b": null
+        }
+      ],
+      "c": {
+        "d": [
+          [],
+          {}
+        ]
+      }
+    },
+    "indented": "{\n  \"a\": [\n    1,\n    2,\n    {\n      \"b\": null\n    }\n  ],\n  \"c\": {\n    \"d\": [\n      [],\n      {}\n    ]\n  }\n}",
+    "compact": "{\"a\": [1, 2, {\"b\": null}], \"c\": {\"d\": [[], {}]}}"
+  },
+  {
+    "value": [],
+    "indented": "[]",
+    "compact": "[]"
+  },
+  {
+    "value": {},
+    "indented": "{}",
+    "compact": "{}"
+  },
+  {
+    "value": [
+      [],
+      [
+        {}
+      ],
+      {
+        "k": []
+      }
+    ],
+    "indented": "[\n  [],\n  [\n    {}\n  ],\n  {\n    \"k\": []\n  }\n]",
+    "compact": "[[], [{}], {\"k\": []}]"
+  },
+  {
+    "value": "plain",
+    "indented": "\"plain\"",
+    "compact": "\"plain\""
+  },
+  {
+    "value": "café ☕ 😀  \u0001 \"quoted\" back\\slash\n\t",
+    "indented": "\"caf\\u00e9 \\u2615 \\ud83d\\ude00 \\u007f \\u0001 \\\"quoted\\\" back\\\\slash\\n\\t\"",
+    "compact": "\"caf\\u00e9 \\u2615 \\ud83d\\ude00 \\u007f \\u0001 \\\"quoted\\\" back\\\\slash\\n\\t\""
+  },
+  {
+    "value": 1e-05,
+    "indented": "1e-05",
+    "compact": "1e-05"
+  },
+  {
+    "value": 1.5e+16,
+    "indented": "1.5e+16",
+    "compact": "1.5e+16"
+  },
+  {
+    "value": 0.1,
+    "indented": "0.1",
+    "compact": "0.1"
+  },
+  {
+    "value": 123456789012,
+    "indented": "123456789012",
+    "compact": "123456789012"
+  },
+  {
+    "value": -0.0,
+    "indented": "-0.0",
+    "compact": "-0.0"
+  },
+  {
+    "value": true,
+    "indented": "true",
+    "compact": "true"
+  },
+  {
+    "value": false,
+    "indented": "false",
+    "compact": "false"
+  },
+  {
+    "value": null,
+    "indented": "null",
+    "compact": "null"
+  },
+  {
+    "value": [
+      1e+16,
+      0.0001,
+      0.0001234,
+      123456.789,
+      -2.5,
+      1e+22,
+      5e-324
+    ],
+    "indented": "[\n  1e+16,\n  0.0001,\n  0.0001234,\n  123456.789,\n  -2.5,\n  1e+22,\n  5e-324\n]",
+    "compact": "[1e+16, 0.0001, 0.0001234, 123456.789, -2.5, 1e+22, 5e-324]"
+  }
+]

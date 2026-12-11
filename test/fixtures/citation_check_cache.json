@@ -1,0 +1,86 @@
+{
+  "73cfd2b228dfa120a7faf84b7cab9850b9020cf71e3a3f6b7c31354af05e729a": {
+    "choice": "says_nothing",
+    "probabilities": {
+      "supports": 0.0,
+      "contradicts": 0.02,
+      "says_nothing": 0.98
+    },
+    "confidence": 0.97,
+    "seconds": 0.15,
+    "input_tokens": 472,
+    "output_tokens": 48
+  },
+  "1a04769f2a3dfc6e34b66717f1dc754a38585b9f971df24806f60bd1c283e284": {
+    "choice": "supports",
+    "probabilities": {
+      "supports": 0.99,
+      "contradicts": 0.01,
+      "says_nothing": 0.0
+    },
+    "confidence": 0.98,
+    "seconds": 0.17,
+    "input_tokens": 582,
+    "output_tokens": 44
+  },
+  "4cdf9f5eadc3062642352adcdca6abf822c6f7233180152b3358b7ef8744c935": {
+    "choice": "says_nothing",
+    "probabilities": {
+      "supports": 0.01,
+      "contradicts": 0.28,
+      "says_nothing": 0.71
+    },
+    "confidence": 0.56,
+    "seconds": 0.18,
+    "input_tokens": 807,
+    "output_tokens": 48
+  },
+  "aecba6154651d80fb58b5dcefc7642287ae4aa377803ec99c6e56b31e0b5f300": {
+    "choice": "supports",
+    "probabilities": {
+      "supports": 0.99,
+      "contradicts": 0.01,
+      "says_nothing": 0.0
+    },
+    "confidence": 0.98,
+    "seconds": 0.25,
+    "input_tokens": 1196,
+    "output_tokens": 44
+  },
+  "4d669a167ef304e1c98bae7a1d8b05c77f2a46751617e4b5503b505f15718813": {
+    "choice": "supports",
+    "probabilities": {
+      "supports": 1.0,
+      "contradicts": 0.0,
+      "says_nothing": 0.0
+    },
+    "confidence": 1.0,
+    "seconds": 0.16,
+    "input_tokens": 605,
+    "output_tokens": 44
+  },
+  "77c278d6785faf63cec6efb055a018d6dc7e289f0e7947143d8d259708de2b5a": {
+    "choice": "supports",
+    "probabilities": {
+      "supports": 1.0,
+      "contradicts": 0.0,
+      "says_nothing": 0.0
+    },
+    "confidence": 1.0,
+    "seconds": 0.21,
+    "input_tokens": 528,
+    "output_tokens": 44
+  },
+  "19127299b5f3b430a871ab597ede2ab5bea9f85095d776ea50302b0403da3b95": {
+    "choice": "contradicts",
+    "probabilities": {
+      "supports": 0.0,
+      "contradicts": 1.0,
+      "says_nothing": 0.0
+    },
+    "confidence": 1.0,
+    "seconds": 0.16,
+    "input_tokens": 526,
+    "output_tokens": 46
+  }
+}

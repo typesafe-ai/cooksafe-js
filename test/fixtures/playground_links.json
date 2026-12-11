@@ -1,0 +1,120 @@
+[
+  {
+    "name": "string state, one Choice",
+    "state": "Thanks so much for your help.",
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIaAFgIZIDWAzvlRPnDFMfgGYQBO+AnhDF8QQAbAA4A6EABpCIjhDgiUVDNjyFgAHRAiIQgJYoEWgppApuIo2q3MIeqFela9SKig5MUeiK+P4tAJI0KIL4htj4OvqGAPxaTiBQHAYIyaR+ptwIVH6BKPh6NFEp8f4gSBC5IAH5hfgV+cWGWgC+bVKEpCJ6AGqpVN5IaiAAbgCMIC1AA"
+  },
+  {
+    "name": "object state with non-ASCII text, two questions",
+    "state": {
+      "message": "Café ☕ — très bien",
+      "lang": "fr"
+    },
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      },
+      "topic": {
+        "type": "noul",
+        "instructions": "What is the topic of the message?"
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIwAOiIgM7kCGA5gqQaQMJUBmAl-oKhk+gKAT4oATgAvy+AEYBLZKQA0+UgBsqSGgwUhWg0gF8Q8kAAdBEOIZTkM2PIRJGIiySno27KAJ6GXjEFAAWEJJQLvKkkkjkQjBQKJIQEeqkAJJiKH4IAlgo+IYOTggA-HIaUIL5ZVTqdu4I5IkgSdmSYrmOzsWkSBD1jfjN+F3Zrfm6OqEgKBCGQVWkHl71XTCKHSDhkYLRsfF1NqQA6n5UTanpAlNB+BCsAmcU1HRFIDp6BlTTAGoIguRxSDYgABuAEZnkA"
+  },
+  {
+    "name": "with models",
+    "state": [
+      "a",
+      "b"
+    ],
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      }
+    },
+    "models": [
+      "jev-latest",
+      "jev-1.14.0"
+    ],
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIA2gDogCGZANPmQEZkC6INIADgE4RxsoDOGbHkLAybCABsAligRkCokCgCebOcLJQAFhClR1NMlKR8UHGFBRSIJ+bRABJPvhRaELrCnzjpsgPzU9lAcMgghlMKKygh8dmQOXlLOPqGBZEgQcY6JzhleKbJkAL4lLITkbFIAamF81kjCIABuAIxlIHwIEgiWCGAAshBgXXzCRCAAVghNALQS5LKm7VOzLQB0LQAsawAMIIxFQA"
+  },
+  {
+    "name": "emoji in a string state",
+    "state": "Great job 😀 thanks",
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIA4gE4ICGK+AVhAEb6C8G4AB7+KAFuUgNYDOIAGkIAHEhDjCUvDNjyFgAHRDCIAGwCWKBEoKKQKAJ7DtcpVHYR1UE0KXqkvFCRhQU6iA534lASV5t2BDYsKhUNLQB+JVsQKBJNBHjyLz0DBF4vXyp1fzCE6O8QJAhMkB9s-2LQtXyQAF8GwUJyYXUANUTedyQ5EAA3AEZ6oA"
+  },
+  {
+    "name": "emoji in an object state's value",
+    "state": {
+      "message": "Thanks 🙏 so much",
+      "n": 2
+    },
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIwAOiIgM7kCGA5gqQaWgBZVIDW5+gvBuDye-uQj44MKM1IAafKSQN8AJgC+IKSAAOAJwhw1Kchmx5CJdRAA2ASxT0jJlAE81NxiDEQLUG1NIWk5FBqiKBYQfnKkAJJcKMwI+NbY+GrmVggA-JLSrhqpOVRyJvYI5OEgESj4FlzJltaZMhCl5ZVcSBAVNamkij0qhFRqFgBqCBrkIUhGIABuAIwgikA"
+  },
+  {
+    "name": "emoji in a question's text",
+    "state": "ok",
+    "questions": {
+      "emoji": {
+        "type": "noul",
+        "instructions": "Does the text use an emoji like 😀?"
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIEA1iADSEAOAThHJSgM4bZ6HAA6ICcEAVgEsuBTiBQBPSgmH4uSCDAA2XClwFJGKajCgoBEDTK4ARCAkb4UACwSWsKfDEa2Ahknw9+A-IoHFbgLwbgAB7APxcAL7h5IQulAIAagjUjPpIbCAAbgCMIOFAA"
+  },
+  {
+    "name": "BMP non-ASCII mixed with astral characters",
+    "state": "Café ☕ 😀 — 𝄞 􏿿 end",
+    "questions": {
+      "polite": {
+        "type": "choice",
+        "instructions": "Is the text polite?",
+        "criteria": {
+          "yes": "It is polite",
+          "no": "It is not polite"
+        }
+      }
+    },
+    "link": "https://console.typesafe.ai/playground#share/N4IgJg9gxgrgtgUwHYBcAqCAeKQC4AEIAwgIYBmAl-oKhk+gvBuAAe-oCgE+gLBuB4u-oP-bg--v7IwIADSEADgCcIcMSgDOGbHkLAAOiDEQANgEsUCdQTUgUATzEHl6qAAsIOqJdHqdSOSgkwoKHRDeH8dQBJOXwUGwQwrBR8TV19AH51ZxAoCT0EdJIA41MEOQDgmJ1QuIzkwJAkCEKQIOLQ6piy-XUAXw6RQhIxHQA1TLlfJGUQADcARhA2oA"
+  }
+]
