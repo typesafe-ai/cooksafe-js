@@ -119,7 +119,8 @@ jobs:
             if (!ok) { console.error(`npm ${process.argv[1]} is older than 11.5.1`); process.exit(1); }
           ' "$(npm --version)"
 
-      # Publishing the tarball runs no package scripts
+      # Publishing the tarball runs no package scripts. npm authenticates through the trusted
+      # publisher, so the job holds no token.
       - name: Publish
         run: |
           version="${GITHUB_REF_NAME#v}"
@@ -133,7 +134,3 @@ jobs:
             *) dist_tag=latest ;;
           esac
           npm publish "./$tarball" --provenance --access public --tag "$dist_tag"
-        env:
-          # Set only for the first publish. With it unset, npm authenticates
-          # through the trusted publisher.
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
